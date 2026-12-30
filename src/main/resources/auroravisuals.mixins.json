@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.example.auroravisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameOptionsMixin",
+    "GameRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
